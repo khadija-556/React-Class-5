@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+.main {
+    width: 600px;
+    height: 300px;
+    display: flex;
+    margin: auto;
+}
+
+.blue {
+    width: 200px;
+    height: 300px;
+    background-color: blue;
+}
+
+.white {
+    width: 200px;
+    height: 300px;
+    background-color: white;
+}
+
+.red {
+    width: 200px;
+    height: 300px;
+    background-color: red;
+}

@@ -1,0 +1,23 @@
+.main{
+    height: 300px;
+    width: 600px;
+    background-color: aqua;
+
+}
+
+.one{
+    height: 100px;
+    width: 600px;
+    background-color: black;
+}
+
+.two{
+    height: 100px;
+    width: 600px;
+    background-color: red;
+}
+.three{
+    height: 100px;
+    width: 600px;
+    background-color:yellow;
+}

@@ -1,0 +1,211 @@
+.main{
+    height: 400px;
+    width: 600px;
+    background-color: yellow;
+}
+.n1{
+    height: 100px;
+    width: 600px;
+    background-color: rgb(193, 46, 164);
+}
+.n2{
+    height: 100px;
+    width: 600px;
+    background-color: rgb(92, 75, 203);
+    display: flex;
+}
+.n3{
+    height: 100px;
+    width: 600px;
+    background-color: rgb(89, 6, 64);
+}
+.n4{
+    height: 100px;
+    width: 600px;
+    background-color: rgb(216, 121, 48);
+    display: flex;
+}
+.n5{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(230, 110, 210);
+}
+.n6{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(79, 108, 239);
+}
+.n7{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(126, 190, 49);
+}
+.n8{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(106, 108, 235);
+}
+.n9{
+    height: 25px;
+    width: 150px;
+    background-color: rgb(192, 235, 106);
+}
+.n10{
+    height: 25px;
+    width: 150px;
+    background-color: rgb(62, 64, 221);
+}
+.n11{
+    height: 25px;
+    width: 150px;
+    background-color: rgb(44, 141, 67);
+    display: flex;
+    
+}
+.n12{
+    height: 25px;
+    width: 150px;
+    background-color: rgb(180, 176, 52);
+    display: flex;
+    
+    
+}
+.n13{
+    height: 25px;
+    width: 75px;
+    background-color: red;
+}
+.n14{
+    height: 25px;
+    width: 75px;
+    background-color: rgb(0, 255, 136);
+}
+.n15{
+    height: 25px;
+    width: 75px;
+    background-color: rgb(136, 0, 255);
+}
+.n16{
+    height: 25px;
+    width: 75px;
+    background-color: rgb(255, 191, 0);
+}
+.n17{
+    height: 50px;
+    width: 150px;
+    background-color: rgb(218, 44, 44);
+
+}
+.n18{
+    height: 50px;
+    width: 150px;
+    background-color: rgb(42, 206, 45);
+
+}
+.n19{
+    height: 100px;
+    width: 300px;
+    background-color: rgb(76, 44, 203);
+
+}
+.n20{
+    height: 100px;
+    width: 300px;
+    background-color: rgb(42, 206, 45);
+    display: flex;
+
+}
+.n21{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(42, 206, 45);
+
+}
+.n22{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(178, 48, 230);
+
+}
+.n23{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(36, 164, 199);
+
+}
+.n24{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(207, 236, 60);
+    display: flex;
+
+}
+.n25{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(224, 151, 14);
+
+}
+.n26{
+    height: 100px;
+    width: 75px;
+    background-color: rgb(207, 236, 60);
+
+}
+.n27{
+    height: 50px;
+    width: 38px;
+    background-color: rgb(60, 236, 145);
+
+}
+.n28{
+    height: 50px;
+    width: 38px;
+    background-color: rgb(216, 96, 16);
+
+}
+.n29{
+    height: 50px;
+    width: 38px;
+    background-color: rgb(52, 117, 202);
+
+}
+.n30{
+    height: 50px;
+    width: 38px;
+    background-color: rgb(182, 215, 50);
+}
+.n31{
+    height: 25px;
+    width: 38px;
+    background-color: rgb(79, 195, 44);
+    display: flex;
+}
+.n32{
+    height: 25px;
+    width: 38px;
+    background-color: rgb(182, 215, 50);
+    display: flex;
+}
+.n33{
+    height: 25px;
+    width: 19px;
+    background-color: rgb(168, 26, 164);
+}
+.n34{
+    height: 25px;
+    width: 19px;
+    background-color: rgb(182, 215, 50);
+}
+.n35{
+    height: 25px;
+    width: 19px;
+    background-color: rgb(82, 4, 15);
+}
+.n36{
+    height: 25px;
+    width: 19px;
+    background-color: rgb(23, 197, 4);
+}
+
+
