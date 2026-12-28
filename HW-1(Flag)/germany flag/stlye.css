@@ -5,18 +5,18 @@
 
 }
 
-.one{
+.blue{
     height: 100px;
     width: 600px;
     background-color: black;
 }
 
-.two{
+.white{
     height: 100px;
     width: 600px;
     background-color: red;
 }
-.three{
+.red{
     height: 100px;
     width: 600px;
     background-color:yellow;

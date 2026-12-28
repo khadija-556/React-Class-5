@@ -1,0 +1,19 @@
+.main {
+    width: 600px;
+    height: 360px;
+    background-color: green;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.red {
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 50%;
+    
+}
+
